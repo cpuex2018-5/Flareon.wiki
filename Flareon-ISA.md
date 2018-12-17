@@ -51,7 +51,7 @@ OP_INOUT = 1111111
 + OP_JALR
 ```
 | name |                 meaning                       |
-| jalr | reg[e_rd] = pc + 1; pc = reg[e_rs1] + e_imm_i | 
+| jalr | reg[e_rd] = pc + 4; pc = reg[e_rs1] + e_imm_i | 
 ```
 + OP_BRANCH
 ```

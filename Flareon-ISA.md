@@ -31,10 +31,10 @@ OP_INOUT = 1111111
 
 + OP_IMM
 ```
-| name | e_funct |            mean             |
-| addi |   000   | e_rd = e_rs1 + e_imm_i      |
-| slli |   001   | e_rd = e_rs1 << e_imm_sham  |
-| xori |   100   | e_rd = e_rs1 ^ e_imm_i      |
-| srai |   101   | e_rd = e_rs1 >>> e_imm_sham |
-| andi |   111   | e_rd = e_rs1 & e_imm_i      |
+| name | e_funct |                mean                   |
+| addi |   000   | reg[e_rd] = reg[e_rs1] + e_imm_i      |
+| slli |   001   | reg[e_rd] = reg[e_rs1] << e_imm_sham  |
+| xori |   100   | reg[e_rd] = reg[e_rs1] ^ e_imm_i      |
+| srai |   101   | reg[e_rd] = reg[e_rs1] >>> e_imm_sham |
+| andi |   111   | reg[e_rd] = reg[e_rs1] & e_imm_i      |
 ```

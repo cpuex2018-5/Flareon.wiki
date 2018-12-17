@@ -31,10 +31,32 @@ OP_INOUT = 1111111
 
 + OP_IMM
 ```
-| name | e_funct |                mean                   |
+| name | e_funct |               meaning                 |
 | addi |   000   | reg[e_rd] = reg[e_rs1] + e_imm_i      |
 | slli |   001   | reg[e_rd] = reg[e_rs1] << e_imm_sham  |
 | xori |   100   | reg[e_rd] = reg[e_rs1] ^ e_imm_i      |
 | srai |   101   | reg[e_rd] = reg[e_rs1] >>> e_imm_sham |
 | andi |   111   | reg[e_rd] = reg[e_rs1] & e_imm_i      |
+```
++ OP_LUI
+```
+| name |       meaning       |
+| lui  | reg[e_rd] = e_imm_u |
+```
++ OP_AUIPC
+```
+| name  |         meaning          |
+| auipc | reg[e_rd] = pc + e_imm_u |
+```
++ OP_JALR
+```
+| name |                 meaning                       |
+| jalr | reg[e_rd] = pc + 4; pc = reg[e_rs1] + e_imm_i | 
+```
++ OP_BRANCH
+| name | e_funct |                     meaning                        |
+| beq  |   000   | pc = pc + (reg[e_rs1] == reg[e_rs2] ? e_imm_b : 4) |
+| bne  |   001   | pc = pc + (reg[e_rs1] != reg[e_rs2] ? e_imm_b : 4) |
+| blt  |   100   | pc = pc + (reg[e_rs1] < reg[e_rs2] ? e_imm_b : 4)  |
+| bge  |   101   | pc = pc + (reg[e_rs1] >= reg[e_rs2] ? e_imm_b : 4) |
 ```

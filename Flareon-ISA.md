@@ -73,10 +73,10 @@ OP_INOUT = 1111111
 ```
 + OP_OP
 ```
-| name | funct |  funct7  |            meaning            |
-| add  |  000  | 0000000  | reg[rd] = reg[rs1] + reg[rs2] |
-| sub  |  000  | 0100000  | reg[rd] = reg[rs1] - reg[rs2] |
-| xor  |  100  |    -     | reg[rd] = reg[rs1] ^ reg[rs2] |
+| name | funct |            meaning            |
+| add  |  000  | reg[rd] = reg[rs1] + reg[rs2] |
+| sub  |  010  | reg[rd] = reg[rs1] - reg[rs2] |
+| xor  |  100  | reg[rd] = reg[rs1] ^ reg[rs2] |
 ```
 + LOAD_FP
 ```
@@ -90,19 +90,19 @@ OP_INOUT = 1111111
 ```
 + OP_FP
 ```
-| name  | funct7   | funct |              meaning              |
-| fadd  | 0000000  |   -   | freg[rd] = freg[rs1] + freg[rs2]  |
-| fsub  | 0000100  |   -   | freg[rd] = freg[rs1] - freg[rs2]  |
-| fmul  | 0001000  |   -   | freg[rd] = freg[rs1] * freg[rs2]  |
-| fdiv  | 0001100  |   -   | freg[rd] = freg[rs1] / freg[rs2]  |
-| fsqrt | 0101100  |   -   | freg[rd] = sqrt(freg[rs1])        |
-| feq   | 1010000  |  010  | freg[rd] = freg[rs1] == freg[rs2] |
-| flt   | 1010000  |  001  | freg[rd] = freg[rs1] < freg[rs2]  |
-| fle   | 1010000  |  000  | freg[rd] = freg[rs1] <= freg[rs2] |
-| fmv   | 0010000  |  000  | freg[rd] = freg[rs1]              |
-| fneg  | 0010000  |  001  | freg[rd] = -1 * freg[rs1]         |
-| fabs  | 0010000  |  010  | freg[rd] = abs(freg[rs1])         |
-| finv  | 0010000  |  011  | freg[rd] = inverse(freg[rs1])     |
+| name  | funct7   |              meaning              |
+| fadd  | 0000000  | freg[rd] = freg[rs1] + freg[rs2]  |
+| fsub  | 0000100  | freg[rd] = freg[rs1] - freg[rs2]  |
+| fmul  | 0001000  | freg[rd] = freg[rs1] * freg[rs2]  |
+| fdiv  | 0001100  | freg[rd] = freg[rs1] / freg[rs2]  |
+| fsqrt | 0101100  | freg[rd] = sqrt(freg[rs1])        |
+| feq   | 1010010  | freg[rd] = freg[rs1] == freg[rs2] |
+| flt   | 1010001  | freg[rd] = freg[rs1] < freg[rs2]  |
+| fle   | 1010000  | freg[rd] = freg[rs1] <= freg[rs2] |
+| fmv   | 0010000  | freg[rd] = freg[rs1]              |
+| fneg  | 0010001  | freg[rd] = -1 * freg[rs1]         |
+| fabs  | 0010010  | freg[rd] = abs(freg[rs1])         |
+| finv  | 0010011  | freg[rd] = inverse(freg[rs1])     |
 ```
 + OP_INOUT
 ```

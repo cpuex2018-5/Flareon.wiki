@@ -1,15 +1,5 @@
 # flareon ISA extension
 
-## Integer命令
-
-~RV32MからMUL, DIVを追加~ シフトで代用することにした
-
-```
-|31   25|24   20|19   15|14 12|11   7|6     0|
-|0000001|  rs2  |  rs1  | 000 |  rd  |0110011| mul
-|0000001|  rs2  |  rs1  | 100 |  rd  |0110011| div
-```
-
 ## I/O
 ### 動作
 * `w    rs` : `rs`の内容の下位8bitをuartに送信する
@@ -56,14 +46,7 @@
 
 #### eevee original extension
 
-```
-|32     25|24   20|19    15|14    12|11   7|6     0|
-| 0010000 | 00000 |  rs1   | funct3 |  rd  |1010011|
-| 0010000 | 00000 |  rs1   |  000   |  rd  |1010011| fmv.s
-| 0010000 | 00000 |  rs1   |  001   |  rd  |1010011| fneg.s
-| 0010000 | 00000 |  rs1   |  010   |  rd  |1010011| fabs.s
-| 0010000 | 00000 |  rs1   |  011   |  rd  |1010011| finv.s
-```
+fmv.s, fneg.s, fabs.s, finv.s ([Flareon ISA](https://github.com/cpuex2018-5/Flareon/wiki/Flareon-ISA)を参照)
 
 ## pseudo-instruction
 
@@ -81,9 +64,14 @@
 | `jr rs` | `jalr x0, rs, 0` | Jump register |
 | `ret` | `jalr x0, x1, 0` | Return from subroutine |
 | `call offset` | `auipc x6, offset[31:12]` <br> `jalr x1, x6, offset[11:0]` | Call far-away subroutine |
+| `tail offset` | `auipc x6, offset[31:12]` <br> `jalr x0, x6, offset[11:0]` | Tail-call far-away subroutine |
 
-### eevee original
+### flareon original
 | Pseudo Instruction | Base Instruction | Meaning |
 |:-------------------|:-----------------|:--------|
 | `b offset` | `bge zero, zero, offset` | Branch unconditionally |
 | `fli frd, label` | `lui frd, label[31:12]` <br> `addi frd, frd, label[11:0]` | Load immediate for float |
+| `lwl rd, label(rs)` | (`label` はアセンブル時に計算) | rd <- label + rs |
+| `swl rd, label(rs)` | (`label` はアセンブル時に計算) | label + rs <- rd |
+| `flwl frd, label(frs)` | (`label` はアセンブル時に計算) | frd <- label + frs |
+| `fswl frd, label(frs)` | (`label` はアセンブル時に計算) | label + frs <- frd |

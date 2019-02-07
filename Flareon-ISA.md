@@ -60,6 +60,10 @@ OP_INOUT = 1111111
 | bne  |  001  | pc = pc + (reg[rs1] != reg[rs2] ? imm_b : 4) |
 | blt  |  100  | pc = pc + (reg[rs1] < reg[rs2] ? imm_b : 4)  |
 | bge  |  101  | pc = pc + (reg[rs1] >= reg[rs2] ? imm_b : 4) |
+| beqi  |  010  | pc = pc + (reg[rs1] == imm_sham ? imm_b : 4) |
+| bnei  |  011  | pc = pc + (reg[rs1] != imm_sham ? imm_b : 4) |
+| blti  |  110  | pc = pc + (reg[rs1] < imm_sham ? imm_b : 4)  |
+| bgei  |  111  | pc = pc + (reg[rs1] >= imm_sham ? imm_b : 4) |
 ```
 + OP_LOAD
 ```

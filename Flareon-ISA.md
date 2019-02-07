@@ -63,7 +63,7 @@ OP_INOUT = 1111111
 | beqi  |  010  | pc = pc + (reg[rs1] == imm_sham ? imm_b : 4) |
 | bnei  |  011  | pc = pc + (reg[rs1] != imm_sham ? imm_b : 4) |
 | blti  |  110  | pc = pc + (reg[rs1] < imm_sham ? imm_b : 4)  |
-| bgei  |  111  | pc = pc + (reg[rs1] >= imm_sham ? imm_b : 4) |
+| bgti  |  111  | pc = pc + (reg[rs1] >= imm_sham ? imm_b : 4) |  (not bgei)
 ```
 + OP_LOAD
 ```

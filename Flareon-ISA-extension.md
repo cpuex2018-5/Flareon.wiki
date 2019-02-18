@@ -75,3 +75,7 @@ fmv.s, fneg.s, fabs.s, finv.s ([Flareon ISA](https://github.com/cpuex2018-5/Flar
 | `swl rd, label(rs)` | (`label` はアセンブル時に計算) | label + rs <- rd |
 | `flwl frd, label(frs)` | (`label` はアセンブル時に計算) | frd <- label + frs |
 | `fswl frd, label(frs)` | (`label` はアセンブル時に計算) | label + frs <- frd |
+| `lwd rd, label(imm)` | (`label` はアセンブル時に計算) | rd <- (label + imm) |
+| `swd rd, label(imm)` | (`label` はアセンブル時に計算) | (label + imm) <- rd |
+| `flwd frd, label(imm)` | (`label` はアセンブル時に計算) | frd <- (label + imm) |
+| `fswd frd, label(imm)` | (`label` はアセンブル時に計算) | (label + imm) <- frd |

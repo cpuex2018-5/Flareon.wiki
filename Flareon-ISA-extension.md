@@ -9,25 +9,12 @@
 * addi, xori, slli, srai, add, sub, xor
 
 ## I/O
-### 動作
 | mnemo   | 命令形式 | 補足など |
 |:-------|:--------|:--------|
 | w | `w  rs` | `rs`の内容の下位8bitをuartに送信する |
 | r | `r  rd` | uartから受信した8bitを`rd`に入れる |
 
-### 命令フォーマット
-
-```
-|31        20|19 15|14  12|11  7|6     0|
-|000000000000|00000|funct3| reg | opcode|
-|000000000000|  rs | 000  |00000|1111111| w (write)
-|000000000000|00000| 001  |  rd |1111111| r (read)
-```
-
 ## Floating Point
-### 動作
-
-#### RV32F standard extensionから
 | mnemo   | 命令形式 | 補足など |
 |:------|:--------|:--------|
 | flw   | `flw     frd, offset(rs)` | |
@@ -40,23 +27,10 @@
 | feq   | `feq     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は-1,falseの場合は0を入れる |
 | fle.s   | `fle     rd, frs1, frs2` | 同上 |
 | flt.s   | `flt     rd, frs1, frs2` | 同上 |
-
-#### eevee original extension
-
-| mnemo   | 命令形式 | 補足など |
-|:-------|:--------|:--------|
 | fmv  | `fmv      frd, frs` | |
 | fneg | `fneg     frd, frs` | 符号反転 |
 | fabs | `fabs     frd, frs` | レイトレで必要 |
 | finv | `finv     frd, frs` | 逆数 |
-
-### 命令フォーマット
-#### RV32F standard extension
-マニュアルに準ずる
-
-#### eevee original extension
-
-fmv.s, fneg.s, fabs.s, finv.s ([Flareon ISA](https://github.com/cpuex2018-5/Flareon/wiki/Flareon-ISA)を参照)
 
 ## pseudo-instruction
 

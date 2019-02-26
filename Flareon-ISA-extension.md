@@ -1,5 +1,13 @@
 # flareon ISA extension
 
+## RV32-I
+* lui (load upper immediate)
+* auipc (add upper immediate to pc)
+* jalr (jump and link register)
+* lw (load word), sw (store word)
+* beq, bne, blt, bge
+* addi, xori, slli, srai, add, sub, xor
+
 ## I/O
 ### 動作
 * `w    rs` : `rs`の内容の下位8bitをuartに送信する

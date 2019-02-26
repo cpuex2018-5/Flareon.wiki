@@ -1,4 +1,4 @@
-# Flareon-ISA
+# Flareon Instruction Format
 
 ## structure
 ```

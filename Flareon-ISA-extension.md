@@ -30,25 +30,25 @@
 #### RV32F standard extensionから
 | mnemo   | 命令形式 | 補足など |
 |:------|:--------|:--------|
-| flw   | `flw       frd, offset(rs)` | |
-| fsw   | `fsw       frs, offset(rd)` | |
-| fadd  | `fadd.s    frd, frs1, frs2` | |
-| fsub  | `fsub.s    frd, frs1, frs2` | |
-| fmul  | `fmul.s    frd, frs1, frs2` | |
-| fdiv  | `fdiv.s    frd, frs1, frs2` | |
-| fsqrt | `fsqrt.s   frd, frs`       | |
-| feq   | `feq.s     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は-1,falseの場合は0を入れる |
-| fle.s   | `fle.s     rd, frs1, frs2` | 同上 |
-| flt.s   | `flt.s     rd, frs1, frs2` | 同上 |
+| flw   | `flw     frd, offset(rs)` | |
+| fsw   | `fsw     frs, offset(rd)` | |
+| fadd  | `fadd    frd, frs1, frs2` | |
+| fsub  | `fsub    frd, frs1, frs2` | |
+| fmul  | `fmul    frd, frs1, frs2` | |
+| fdiv  | `fdiv    frd, frs1, frs2` | |
+| fsqrt | `fsqrt   frd, frs`       | |
+| feq   | `feq     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は-1,falseの場合は0を入れる |
+| fle.s   | `fle     rd, frs1, frs2` | 同上 |
+| flt.s   | `flt     rd, frs1, frs2` | 同上 |
 
 #### eevee original extension
 
 | mnemo   | 命令形式 | 補足など |
 |:-------|:--------|:--------|
-| fmv  | `fmv.s      frd, frs` | |
-| fneg | `fneg.s     frd, frs` | 符号反転 |
-| fabs | `fabs.s     frd, frs` | レイトレで必要 |
-| finv | `finv.s     frd, frs` | 逆数 |
+| fmv  | `fmv      frd, frs` | |
+| fneg | `fneg     frd, frs` | 符号反転 |
+| fabs | `fabs     frd, frs` | レイトレで必要 |
+| finv | `finv     frd, frs` | 逆数 |
 
 ### 命令フォーマット
 #### RV32F standard extension

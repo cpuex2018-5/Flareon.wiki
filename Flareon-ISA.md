@@ -1,4 +1,4 @@
-# flareon ISA extension
+# flareon ISA
 
 ## RV32-I
 * lui (load upper immediate)

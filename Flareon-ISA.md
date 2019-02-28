@@ -1,12 +1,22 @@
 # flareon ISA
 
-## RV32-I
-* lui (load upper immediate)
-* auipc (add upper immediate to pc)
-* jalr (jump and link register)
-* lw (load word), sw (store word)
-* beq, bne, blt, bge
-* addi, xori, slli, srai, add, sub, xor
+## from RV32-I
+| mnemo    | meaning |
+|:---------|:--------|
+| `lui`      | load upper immediate |
+| `auipc`    | add upper immediate to pc |
+| `jalr`     | jump and link register |
+| `lw`       | load word |
+| `sw`       | store word |
+| `beq`      | branch if equal |
+| `bne`      | branch if not equal |
+| `blt`      | branch if less than |
+| `bge`      | branch is greater than or equal |
+| `add`/`addi` | addition |
+| `xor`/`xori` | xor |
+| `sub`      | subtraction |
+| `slli`     | left logical shift |
+| `srai`     | right arithmetic shift |
 
 ## extended instruction for integer register
 RV32Iにはないオリジナルの整数レジスタ用命令

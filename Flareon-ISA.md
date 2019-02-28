@@ -24,7 +24,7 @@
 | fmul  | `fmul    frd, frs1, frs2` | |
 | fdiv  | `fdiv    frd, frs1, frs2` | |
 | fsqrt | `fsqrt   frd, frs`       | |
-| feq   | `feq     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は-1,falseの場合は0を入れる |
+| feq   | `feq     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は1,falseの場合は0を入れる |
 | fle   | `fle     rd, frs1, frs2` | 同上 |
 | flt   | `flt     rd, frs1, frs2` | 同上 |
 | fmv   | `fmv      frd, frs` | |

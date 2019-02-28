@@ -54,6 +54,8 @@ RV32Iにはないオリジナルの整数レジスタ用命令
 ## pseudo-instruction
 
 ### RISC-V referenceから
+[RISC-Vの仕様](https://content.riscv.org/wp-content/uploads/2017/05/riscv-spec-v2.2.pdf)のp110で定義されている。
+
 | Pseudo Instruction | Base Instruction | Meaning |
 |:-------------------|:-----------------|:--------|
 | `la rd, symbol` | `auipc rd, symbol[31:12]` <br> `addi rd, rd, symbol[11:0]` | Load address |

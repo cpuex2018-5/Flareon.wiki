@@ -25,12 +25,12 @@
 | fdiv  | `fdiv    frd, frs1, frs2` | |
 | fsqrt | `fsqrt   frd, frs`       | |
 | feq   | `feq     rd, frs1, frs2` | frs1, frs2は浮動小数レジスタでrdは整数レジスタ <br> trueの場合は-1,falseの場合は0を入れる |
-| fle.s   | `fle     rd, frs1, frs2` | 同上 |
-| flt.s   | `flt     rd, frs1, frs2` | 同上 |
-| fmv  | `fmv      frd, frs` | |
-| fneg | `fneg     frd, frs` | 符号反転 |
-| fabs | `fabs     frd, frs` | レイトレで必要 |
-| finv | `finv     frd, frs` | 逆数 |
+| fle   | `fle     rd, frs1, frs2` | 同上 |
+| flt   | `flt     rd, frs1, frs2` | 同上 |
+| fmv   | `fmv      frd, frs` | |
+| fneg  | `fneg     frd, frs` | 符号反転 |
+| fabs  | `fabs     frd, frs` | レイトレで必要 |
+| finv  | `finv     frd, frs` | 逆数 |
 
 ## pseudo-instruction
 

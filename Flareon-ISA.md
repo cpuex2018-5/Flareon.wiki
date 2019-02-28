@@ -1,6 +1,9 @@
 # flareon ISA
 
 ## from RV32-I
+`addi`, `xori` など末尾に`i`がついている命令では、レジスタの値と即値の間での演算を行う。
+命令形式などの詳細はRISC-Vのスペックまたは[この記事](http://progrunner.hatenablog.jp/entry/2017/12/03/221829)を参照。
+
 | mnemo    | meaning |
 |:---------|:--------|
 | `lui`      | load upper immediate |

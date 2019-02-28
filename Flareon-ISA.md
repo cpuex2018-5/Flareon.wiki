@@ -8,11 +8,15 @@
 * beq, bne, blt, bge
 * addi, xori, slli, srai, add, sub, xor
 
-## I/O
+## extended instruction for integer register
 | mnemo   | 命令形式 | 補足など |
 |:-------|:--------|:--------|
-| w | `w  rs` | `rs`の内容の下位8bitをuartに送信する |
-| r | `r  rd` | uartから受信した8bitを`rd`に入れる |
+| `beqi` | `beqi rs, imm, label` | |
+| `bnei` | `bnei rs, imm, label` | |
+| `blti` | `blti rs, imm, label` | |
+| `bgti` | `bgti rs, imm, label` | |
+| `w` | `w  rs` | `rs`の内容の下位8bitをuartに送信する |
+| `r` | `r  rd` | uartから受信した8bitを`rd`に入れる |
 
 ## Floating Point
 | mnemo   | 命令形式 | 補足など |

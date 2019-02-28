@@ -11,10 +11,10 @@
 ## extended instruction for integer register
 | mnemo   | 命令形式 | 補足など |
 |:-------|:--------|:--------|
-| `beqi` | `beqi rs, imm, label` | |
-| `bnei` | `bnei rs, imm, label` | |
-| `blti` | `blti rs, imm, label` | |
-| `bgti` | `bgti rs, imm, label` | |
+| `beqi` | `beqi rs, imm, label` | branch if equal immediate |
+| `bnei` | `bnei rs, imm, label` | branch if not equal immediate |
+| `blti` | `blti rs, imm, label` | branch if less than immediate |
+| `bgti` | `bgti rs, imm, label` | branch if greater than immediate |
 | `w` | `w  rs` | `rs`の内容の下位8bitをuartに送信する |
 | `r` | `r  rd` | uartから受信した8bitを`rd`に入れる |
 

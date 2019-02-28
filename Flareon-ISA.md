@@ -9,6 +9,8 @@
 * addi, xori, slli, srai, add, sub, xor
 
 ## extended instruction for integer register
+RV32Iにはないオリジナルの整数レジスタ用命令
+
 | mnemo   | 命令形式 | 補足など |
 |:-------|:--------|:--------|
 | `beqi` | `beqi rs, imm, label` | branch if equal immediate |

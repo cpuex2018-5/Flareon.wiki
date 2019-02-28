@@ -57,7 +57,6 @@ RV32Iにはないオリジナルの整数レジスタ用命令
 | Pseudo Instruction | Base Instruction | Meaning |
 |:-------------------|:-----------------|:--------|
 | `la rd, symbol` | `auipc rd, symbol[31:12]` <br> `addi rd, rd, symbol[11:0]` | Load address |
-| `lda rd, symbol` | `lui rd, symbol[31:12]` <br> `addi rd, rd, symbol[11:0]` | Load data address |
 | `li rd, imm` | `addi rd, x0, imm` or <br> `lui rd, imm[31:12]` <br> `addi rd, rd, imm[11:0]` | Load immediate |
 | `mv rd, rs` | `addi rd, rs, 0` | Copy registers |
 | `neg rd, rs` | `sub rd, x0, rs` | Two's complement |
@@ -73,6 +72,7 @@ RV32Iにはないオリジナルの整数レジスタ用命令
 | Pseudo Instruction | Base Instruction | Meaning |
 |:-------------------|:-----------------|:--------|
 | `b offset` | `bge zero, zero, offset` | Branch unconditionally |
+| `lda rd, symbol` | `lui rd, symbol[31:12]` <br> `addi rd, rd, symbol[11:0]` | Load data address |
 | `fli frd, label` | `lui frd, label[31:12]` <br> `addi frd, frd, label[11:0]` | Load immediate for float |
 | `lwl rd, label(rs)` | (`label` はアセンブル時に計算) | rd <- label + rs |
 | `swl rd, label(rs)` | (`label` はアセンブル時に計算) | label + rs <- rd |
